@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nobel Prize Winners - Notable Laureates</title>
+    <meta name="description"
+        content="Discover Nobel Prize winners across all categories. Read about their achievements, careers, and contributions to humanity.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--navy);
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            color: var(--navy);
+        }
+
+        .bg-navy {
+            background-color: var(--navy) !important;
+        }
+
+        .text-gold {
+            color: var(--gold) !important;
+        }
+
+        .winner-card {
+            transition: all 0.3s ease;
+        }
+
+        .winner-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .winner-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--gold);
+            margin: 30px auto 20px;
+        }
+
+        .filter-btn {
+            padding: 8px 20px;
+            border-radius: 50px;
+            border: 2px solid var(--navy);
+            background: transparent;
+            color: var(--navy);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 5px;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--navy);
+            color: var(--gold);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container nav-container">
+            <a class="logo navbar-brand" href="rtxnbl.html">
+                <div class="logo-icon">N</div>
+                <span class="logo-text">Nobel<span>Prize</span></span>
+            </a>
+            <button class="mobile-menu-btn navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse nav-links" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="rtxnbl.html"><i class="fas fa-home me-1"></i>
+                            Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i>
+                            About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fields.html"><i class="fas fa-award me-1"></i>
+                            Fields</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="winners.html"><i
+                                class="fas fa-users me-1"></i> Winners</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html"><i class="fas fa-images me-1"></i>
+                            Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="videos.html"><i class="fas fa-video me-1"></i>
+                            Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nominations.html"><i
+                                class="fas fa-vote-yea me-1"></i> Nominations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news-events.html"><i
+                                class="fas fa-newspaper me-1"></i> News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html"><i class="fas fa-question-circle me-1"></i>
+                            FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html"><i class="fas fa-sitemap me-1"></i>
+                            Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <h1>Nobel Prize Winners</h1>
+            <nav class="breadcrumb-nav">
+                <a href="rtxnbl.html">Home</a> / <span>Winners</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Winners Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <span class="badge bg-navy text-gold mb-3 px-3 py-2"><i class="fas fa-crown me-1"></i>
+                    Distinguished</span>
+                <h2 class="section-title">Notable Laureates</h2>
+                <p class="section-subtitle">Meet the extraordinary individuals who have shaped our world</p>
+            </div>
+
+            <div class="text-center mb-5 animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="physics">Physics</button>
+                <button class="filter-btn" data-filter="chemistry">Chemistry</button>
+                <button class="filter-btn" data-filter="medicine">Medicine</button>
+                <button class="filter-btn" data-filter="literature">Literature</button>
+                <button class="filter-btn" data-filter="peace">Peace</button>
+                <button class="filter-btn" data-filter="economics">Economics</button>
+            </div>
+
+            <div class="row g-4" id="winnersGrid">
+                <!-- Physics -->
+                <div class="col-md-6 col-lg-4 winner-item physics animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="OIP.webp" alt="Albert Einstein" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Albert Einstein</h3>
+                            <p class="winner-field text-primary fw-bold text-uppercase small">Physics</p>
+                            <span class="winner-year badge bg-navy text-gold">1921</span>
+                            <p class="winner-bio text-muted mt-3">For his services to Theoretical Physics, and
+                                especially for his discovery of the law of the photoelectric effect.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item physics animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop"
+                            alt="Niels Bohr" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Niels Bohr</h3>
+                            <p class="winner-field text-primary fw-bold text-uppercase small">Physics</p>
+                            <span class="winner-year badge bg-navy text-gold">1922</span>
+                            <p class="winner-bio text-muted mt-3">For his services in the investigation of the structure
+                                of atoms and of the radiation emanating from them.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item physics animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop"
+                            alt="Max Planck" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Max Planck</h3>
+                            <p class="winner-field text-primary fw-bold text-uppercase small">Physics</p>
+                            <span class="winner-year badge bg-navy text-gold">1918</span>
+                            <p class="winner-bio text-muted mt-3">For his discovery of energy quanta, which laid the
+                                foundation for quantum theory.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chemistry -->
+                <div class="col-md-6 col-lg-4 winner-item chemistry animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="marie-curie-1911-C45DN0.jpg"
+                            alt="Marie Curie" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Marie Curie</h3>
+                            <p class="winner-field text-success fw-bold text-uppercase small">Chemistry</p>
+                            <span class="winner-year badge bg-navy text-gold">1911</span>
+                            <p class="winner-bio text-muted mt-3">For the discovery of radium and polonium. First person
+                                to win Nobel Prizes in two different scientific fields.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item chemistry animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="OIP (6).webp"
+                            alt="Ernest Rutherford" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Ernest Rutherford</h3>
+                            <p class="winner-field text-success fw-bold text-uppercase small">Chemistry</p>
+                            <span class="winner-year badge bg-navy text-gold">1908</span>
+                            <p class="winner-bio text-muted mt-3">For his investigations into the disintegration of the
+                                elements and the chemistry of radioactive substances.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item chemistry animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="image-9.jpg"
+                            alt="Dorothy Hodgkin" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Dorothy Hodgkin</h3>
+                            <p class="winner-field text-success fw-bold text-uppercase small">Chemistry</p>
+                            <span class="winner-year badge bg-navy text-gold">1964</span>
+                            <p class="winner-bio text-muted mt-3">For her determinations by X-ray techniques of the
+                                structures of important biochemical substances.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine -->
+                <div class="col-md-6 col-lg-4 winner-item medicine animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&h=300&fit=crop"
+                            alt="Alexander Fleming" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Alexander Fleming</h3>
+                            <p class="winner-field text-danger fw-bold text-uppercase small">Medicine</p>
+                            <span class="winner-year badge bg-navy text-gold">1945</span>
+                            <p class="winner-bio text-muted mt-3">For the discovery of penicillin and its curative
+                                effect in various infectious diseases.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item medicine animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop"
+                            alt="Francis Crick" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Francis Crick</h3>
+                            <p class="winner-field text-danger fw-bold text-uppercase small">Medicine</p>
+                            <span class="winner-year badge bg-navy text-gold">1962</span>
+                            <p class="winner-bio text-muted mt-3">For their discoveries concerning the molecular
+                                structure of nucleic acids and its significance for information transfer in living
+                                material.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item medicine animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&h=300&fit=crop"
+                            alt="Jonas Salk" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Jonas Salk</h3>
+                            <p class="winner-field text-danger fw-bold text-uppercase small">Medicine</p>
+                            <span class="winner-year badge bg-navy text-gold">1954</span>
+                            <p class="winner-bio text-muted mt-3">For his discovery of the polio vaccine, which has
+                                saved millions of lives worldwide.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Literature -->
+                <div class="col-md-6 col-lg-4 winner-item literature animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop"
+                            alt="Ernest Hemingway" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Ernest Hemingway</h3>
+                            <p class="winner-field text-warning fw-bold text-uppercase small">Literature</p>
+                            <span class="winner-year badge bg-navy text-gold">1954</span>
+                            <p class="winner-bio text-muted mt-3">For his mastery of the art of narrative, most recently
+                                demonstrated in The Old Man and the Sea.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item literature animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop"
+                            alt="Gabriel Garcia Marquez" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Gabriel Garcia Marquez</h3>
+                            <p class="winner-field text-warning fw-bold text-uppercase small">Literature</p>
+                            <span class="winner-year badge bg-navy text-gold">1982</span>
+                            <p class="winner-bio text-muted mt-3">For his novels and short stories, in which the
+                                fantastic and the realistic are combined in a richly composed world of imagination.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item literature animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop"
+                            alt="Toni Morrison" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Toni Morrison</h3>
+                            <p class="winner-field text-warning fw-bold text-uppercase small">Literature</p>
+                            <span class="winner-year badge bg-navy text-gold">1993</span>
+                            <p class="winner-bio text-muted mt-3">Who in novels characterized by visionary force and
+                                poetic import, gives life to an essential aspect of American reality.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peace -->
+                <div class="col-md-6 col-lg-4 winner-item peace animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop"
+                            alt="Nelson Mandela" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Nelson Mandela</h3>
+                            <p class="winner-field text-info fw-bold text-uppercase small">Peace</p>
+                            <span class="winner-year badge bg-navy text-gold">1993</span>
+                            <p class="winner-bio text-muted mt-3">For his work for the peaceful termination of the
+                                apartheid regime and for laying the foundations for a new democratic South Africa.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item peace animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="OIP (1).webp"
+                            alt="Mother Teresa" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Mother Teresa</h3>
+                            <p class="winner-field text-info fw-bold text-uppercase small">Peace</p>
+                            <span class="winner-year badge bg-navy text-gold">1979</span>
+                            <p class="winner-bio text-muted mt-3">For her humanitarian work among the poorest of the
+                                poor in Calcutta, India, and her dedication to helping those in need.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item peace animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop"
+                            alt="Martin Luther King Jr." class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Martin Luther King Jr.</h3>
+                            <p class="winner-field text-info fw-bold text-uppercase small">Peace</p>
+                            <span class="winner-year badge bg-navy text-gold">1964</span>
+                            <p class="winner-bio text-muted mt-3">For his non-violent struggle for civil rights for the
+                                Afro-American population and his leadership in the American civil rights movement.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Economics -->
+                <div class="col-md-6 col-lg-4 winner-item economics animate-on-scroll">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="OIP (2).webp"
+                            alt="John Nash" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">John Nash</h3>
+                            <p class="winner-field text-secondary fw-bold text-uppercase small">Economic Sciences</p>
+                            <span class="winner-year badge bg-navy text-gold">1994</span>
+                            <p class="winner-bio text-muted mt-3">For his pioneering analysis of equilibria in the
+                                theory of non-cooperative games, known as the Nash Equilibrium.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item economics animate-on-scroll delay-1">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop"
+                            alt="Milton Friedman" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Milton Friedman</h3>
+                            <p class="winner-field text-secondary fw-bold text-uppercase small">Economic Sciences</p>
+                            <span class="winner-year badge bg-navy text-gold">1976</span>
+                            <p class="winner-bio text-muted mt-3">For his achievements in the fields of consumption
+                                analysis, monetary history and theory, and for his demonstration of the complexity of
+                                stabilization policy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 winner-item economics animate-on-scroll delay-2">
+                    <div class="winner-card card h-100 text-center border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop"
+                            alt="Elinor Ostrom" class="winner-photo">
+                        <div class="card-body">
+                            <h3 class="winner-name h4">Elinor Ostrom</h3>
+                            <p class="winner-field text-secondary fw-bold text-uppercase small">Economic Sciences</p>
+                            <span class="winner-year badge bg-navy text-gold">2009</span>
+                            <p class="winner-bio text-muted mt-3">For her analysis of economic governance, especially
+                                the commons. First woman to win the Prize in Economic Sciences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <div class="logo mb-4">
+                        <div class="logo-icon">N</div>
+                        <span class="logo-text">Nobel<span>Prize</span></span>
+                    </div>
+                    <p>The Nobel Prize recognizes outstanding contributions to humanity in physics, chemistry, medicine,
+                        literature, peace, and economic sciences.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="rtxnbl.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="fields.html">Fields</a></li>
+                        <li><a href="winners.html">Winners</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="nominations.html">Nominations</a></li>
+                        <li><a href="news-events.html">News & Events</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <h3>Contact</h3>
+                    <p>MUHAMMAD  HUZAIFA, HAFIZ  M RUHAIM, AYAAN  ALI KHOWAJA, MUHAMMAD  UMAR</p>
+                    <p><i class="fas fa-envelope me-2 text-gold"></i> huzaifa2510d@aptechgdn.net, ruhaim2510d@aptechgdn.net, ayaan2510d@aptechgdn.net, umar2510d@aptechgdn.net</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 2024 Nobel Prize Website. All rights reserved. | Designed with <i
+                        class="fas fa-heart text-danger"></i> for educational purposes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // Filter functionality
+        $('.filter-btn').on('click', function () {
+            const filter = $(this).data('filter');
+            $('.filter-btn').removeClass('active');
+            $(this).addClass('active');
+
+            if (filter === 'all') {
+                $('.winner-item').fadeIn();
+            } else {
+                $('.winner-item').hide();
+                $('.winner-item.' + filter).fadeIn();
+            }
+        });
+    </script>
+</body>
+
+</html>

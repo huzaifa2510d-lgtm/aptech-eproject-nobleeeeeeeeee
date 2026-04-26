@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Nobel Prize - History & Legacy</title>
+    <meta name="description"
+        content="Learn about Alfred Nobel, the history of the Nobel Prize, and how the world's most prestigious awards began.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--navy);
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            color: var(--navy);
+        }
+
+        .bg-navy {
+            background-color: var(--navy) !important;
+        }
+
+        .text-gold {
+            color: var(--gold) !important;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--gold), var(--gold-dark));
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 50%;
+            position: relative;
+            margin-bottom: 50px;
+        }
+
+        .timeline-item:nth-child(even) {
+            justify-content: flex-start;
+            padding-right: 0;
+            padding-left: 50%;
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            max-width: 350px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 30px;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-right: 30px;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: var(--gold);
+            border: 4px solid var(--white);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px var(--gold);
+            z-index: 1;
+        }
+
+        .timeline-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--gold-dark);
+            font-weight: 700;
+        }
+
+        .timeline-title {
+            font-size: 1.1rem;
+            margin: 8px 0;
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .timeline-text {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                justify-content: flex-start;
+                padding-left: 50px;
+                padding-right: 0;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+
+            .timeline-item:nth-child(even) .timeline-content,
+            .timeline-item:nth-child(odd) .timeline-content {
+                margin-left: 0;
+                margin-right: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container nav-container">
+            <a class="logo navbar-brand" href="rtxnbl.html">
+                <div class="logo-icon">N</div>
+                <span class="logo-text">Nobel<span>Prize</span></span>
+            </a>
+            <button class="mobile-menu-btn navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse nav-links" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="rtxnbl.html"><i class="fas fa-home me-1"></i>
+                            Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html"><i
+                                class="fas fa-info-circle me-1"></i> About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fields.html"><i class="fas fa-award me-1"></i>
+                            Fields</a></li>
+                    <li class="nav-item"><a class="nav-link" href="winners.html"><i class="fas fa-users me-1"></i>
+                            Winners</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html"><i class="fas fa-images me-1"></i>
+                            Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="videos.html"><i class="fas fa-video me-1"></i>
+                            Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nominations.html"><i
+                                class="fas fa-vote-yea me-1"></i> Nominations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news-events.html"><i
+                                class="fas fa-newspaper me-1"></i> News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html"><i class="fas fa-question-circle me-1"></i>
+                            FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html"><i class="fas fa-sitemap me-1"></i>
+                            Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <h1>About Nobel Prize</h1>
+            <nav class="breadcrumb-nav">
+                <a href="rtxnbl.html">Home</a> / <span>About</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Alfred Nobel Section -->
+    <section class="section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 animate-on-scroll">
+                    <div class="position-relative">
+                        <img src="R.jpg"
+                            alt="Alfred Nobel Portrait" class="img-fluid rounded-4 shadow-lg">
+                        <div class="position-absolute bottom-0 end-0 p-3 rounded-3 shadow"
+                            style="background: var(--gold); transform: translate(20px, 20px);">
+                            <h4 class="m-0 fw-bold" style="color: var(--navy);">1833 - 1896</h4>
+                            <p class="m-0 small" style="color: var(--navy);">Alfred Nobel</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <span class="badge bg-navy text-gold mb-3 px-3 py-2"><i class="fas fa-user me-1"></i> The
+                        Founder</span>
+                    <h2 class="section-title text-start">Alfred Nobel: The Man Behind the Prize</h2>
+                    <p class="lead text-muted">Alfred Bernhard Nobel was a Swedish chemist, engineer, inventor,
+                        businessman, and philanthropist.</p>
+                    <p class="text-muted">Born on October 21, 1833, in Stockholm, Sweden, Alfred Nobel held 355
+                        different patents during his lifetime. The most famous of these was dynamite, which he invented
+                        in 1867. This invention made him one of the wealthiest men in the world.</p>
+                    <p class="text-muted">However, a premature obituary published in a French newspaper condemned him
+                        for profiting from the sales of arms. This experience led Nobel to change his will, dedicating
+                        his fortune to create the Nobel Prizes.</p>
+
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-flask text-gold mt-1 me-3" style="font-size: 1.2rem;"></i>
+                                <div>
+                                    <h5 class="mb-1">Chemist & Engineer</h5>
+                                    <p class="text-muted small mb-0">Held 355 patents including dynamite</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-industry text-gold mt-1 me-3" style="font-size: 1.2rem;"></i>
+                                <div>
+                                    <h5 class="mb-1">Industrialist</h5>
+                                    <p class="text-muted small mb-0">Owned 90+ armaments factories</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-heart text-gold mt-1 me-3" style="font-size: 1.2rem;"></i>
+                                <div>
+                                    <h5 class="mb-1">Philanthropist</h5>
+                                    <p class="text-muted small mb-0">Donated fortune to humanity</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-globe text-gold mt-1 me-3" style="font-size: 1.2rem;"></i>
+                                <div>
+                                    <h5 class="mb-1">Global Vision</h5>
+                                    <p class="text-muted small mb-0">Prizes without nationality</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <span class="badge bg-navy text-gold mb-3 px-3 py-2"><i class="fas fa-clock me-1"></i> Journey</span>
+                <h2 class="section-title">History of Nobel Prize</h2>
+                <p class="section-subtitle">Key milestones in the journey of the world's most prestigious award</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1833</span>
+                        <h4 class="timeline-title">Birth of Alfred Nobel</h4>
+                        <p class="timeline-text">Alfred Nobel was born in Stockholm, Sweden on October 21. His father
+                            was an inventor and industrialist.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1867</span>
+                        <h4 class="timeline-title">Invention of Dynamite</h4>
+                        <p class="timeline-text">Nobel patented dynamite, a safer way to handle nitroglycerin. This
+                            invention brought him immense wealth.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1888</span>
+                        <h4 class="timeline-title">The Obituary Incident</h4>
+                        <p class="timeline-text">A French newspaper mistakenly published Alfred Nobel's obituary,
+                            calling him "the merchant of death." This event changed his life.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1895</span>
+                        <h4 class="timeline-title">Nobel's Will</h4>
+                        <p class="timeline-text">Alfred Nobel signed his final will at the Swedish-Norwegian Club in
+                            Paris, dedicating 94% of his fortune to the Nobel Prizes.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1896</span>
+                        <h4 class="timeline-title">Death of Alfred Nobel</h4>
+                        <p class="timeline-text">Alfred Nobel died on December 10 in Sanremo, Italy. His estate was
+                            worth approximately 31.5 million Swedish kronor.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1901</span>
+                        <h4 class="timeline-title">First Nobel Prizes Awarded</h4>
+                        <p class="timeline-text">The first Nobel Prizes were awarded on December 10, the fifth
+                            anniversary of Alfred Nobel's death.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">1968</span>
+                        <h4 class="timeline-title">Economic Sciences Prize Added</h4>
+                        <p class="timeline-text">Sveriges Riksbank (Sweden's central bank) established the Prize in
+                            Economic Sciences in Memory of Alfred Nobel.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h4 class="timeline-title">Continued Legacy</h4>
+                        <p class="timeline-text">The Nobel Prize continues to recognize outstanding contributions to
+                            humanity, with over 600 laureates honored across all categories.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selection Process Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <span class="badge bg-navy text-gold mb-3 px-3 py-2"><i class="fas fa-gavel me-1"></i> Process</span>
+                <h2 class="section-title">How Nobel Prize Works</h2>
+                <p class="section-subtitle">Understanding the selection process behind the world's most prestigious
+                    awards</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 animate-on-scroll">
+                    <div class="info-box h-100">
+                        <div class="info-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <h3 class="h5">1. Nominations</h3>
+                        <p>Qualified individuals and organizations submit nominations by January 31 each year.
+                            Self-nominations are not accepted.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll delay-1">
+                    <div class="info-box h-100">
+                        <div class="info-icon"><i class="fas fa-search"></i></div>
+                        <h3 class="h5">2. Review</h3>
+                        <p>The Nobel Committees review nominations, consult experts, and prepare reports on all
+                            candidates throughout the year.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll delay-2">
+                    <div class="info-box h-100">
+                        <div class="info-icon"><i class="fas fa-vote-yea"></i></div>
+                        <h3 class="h5">3. Selection</h3>
+                        <p>Committees vote on the final candidates and submit recommendations to the prize-awarding
+                            institutions for approval.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 animate-on-scroll delay-3">
+                    <div class="info-box h-100">
+                        <div class="info-icon"><i class="fas fa-medal"></i></div>
+                        <h3 class="h5">4. Awarding</h3>
+                        <p>The Nobel Prize is announced in October and formally awarded at ceremonies in Stockholm and
+                            Oslo on December 10.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nobel Foundation Section -->
+    <section class="section bg-navy">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-warning text-dark mb-3 px-3 py-2"><i class="fas fa-building me-1"></i>
+                        Organization</span>
+                    <h2 class="section-title text-white text-start">The Nobel Foundation</h2>
+                    <p class="text-white-50 lead">Established in 1900, the Nobel Foundation manages the assets made
+                        available through Alfred Nobel's will.</p>
+                    <p class="text-white-50">The Foundation ensures that the capital is managed in such a way that
+                        guarantees the continuity of the Nobel Prize and guarantees the independence of the Nobel Prize
+                        awarding institutions: the Royal Swedish Academy of Sciences, the Nobel Assembly at Karolinska
+                        Institutet, the Swedish Academy, and the Norwegian Nobel Committee.</p>
+
+                    <div class="mt-4">
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="bg-gold rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                                style="width: 50px; height: 50px; background: var(--gold);">
+                                <i class="fas fa-landmark" style="color: var(--navy); font-size: 1.2rem;"></i>
+                            </div>
+                            <div class="ms-3">
+                                <h5 class="text-white mb-1">Founded in 1900</h5>
+                                <p class="text-white-50 small mb-0">Based in Stockholm, Sweden</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <div class="bg-gold rounded-circle d-flex align-items-center justify-content-center flex-shrink-0"
+                                style="width: 50px; height: 50px; background: var(--gold);">
+                                <i class="fas fa-shield-alt" style="color: var(--navy); font-size: 1.2rem;"></i>
+                            </div>
+                            <div class="ms-3">
+                                <h5 class="text-white mb-1">Asset Management</h5>
+                                <p class="text-white-50 small mb-0">Manages over $500 million in assets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="OIP (4).webp"
+                        alt="Nobel Foundation Building" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <div class="logo mb-4">
+                        <div class="logo-icon">N</div>
+                        <span class="logo-text">Nobel<span>Prize</span></span>
+                    </div>
+                    <p>The Nobel Prize recognizes outstanding contributions to humanity in physics, chemistry, medicine,
+                        literature, peace, and economic sciences.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="rtxnbl.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="fields.html">Fields</a></li>
+                        <li><a href="winners.html">Winners</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="nominations.html">Nominations</a></li>
+                        <li><a href="news-events.html">News & Events</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <h3>Contact</h3>
+                    <p>MUHAMMAD  HUZAIFA, HAFIZ  M RUHAIM, AYAAN  ALI KHOWAJA, MUHAMMAD  UMAR</p>
+                    <p><i class="fas fa-envelope me-2 text-gold"></i> huzaifa2510d@aptechgdn.net, ruhaim2510d@aptechgdn.net, ayaan2510d@aptechgdn.net, umar2510d@aptechgdn.net</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 2024 Nobel Prize Website. All rights reserved. | Designed with <i
+                        class="fas fa-heart text-danger"></i> for educational purposes</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

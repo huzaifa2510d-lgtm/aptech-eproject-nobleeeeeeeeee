@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nobel Prize Fields - Categories & Details</title>
+    <meta name="description"
+        content="Explore all six Nobel Prize categories: Physics, Chemistry, Medicine, Literature, Peace, and Economic Sciences.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--navy);
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            color: var(--navy);
+        }
+
+        .bg-navy {
+            background-color: var(--navy) !important;
+        }
+
+        .text-gold {
+            color: var(--gold) !important;
+        }
+
+        .field-card {
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .field-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .field-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+        }
+
+        .tab-content-section {
+            display: none;
+        }
+
+        .tab-content-section.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container nav-container">
+            <a class="logo navbar-brand" href="rtxnbl.html">
+                <div class="logo-icon">N</div>
+                <span class="logo-text">Nobel<span>Prize</span></span>
+            </a>
+            <button class="mobile-menu-btn navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse nav-links" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="rtxnbl.html"><i class="fas fa-home me-1"></i>
+                            Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i>
+                            About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="fields.html"><i class="fas fa-award me-1"></i>
+                            Fields</a></li>
+                    <li class="nav-item"><a class="nav-link" href="winners.html"><i class="fas fa-users me-1"></i>
+                            Winners</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html"><i class="fas fa-images me-1"></i>
+                            Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="videos.html"><i class="fas fa-video me-1"></i>
+                            Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nominations.html"><i
+                                class="fas fa-vote-yea me-1"></i> Nominations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news-events.html"><i
+                                class="fas fa-newspaper me-1"></i> News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html"><i class="fas fa-question-circle me-1"></i>
+                            FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sitemap.html"><i class="fas fa-sitemap me-1"></i>
+                            Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+        <div class="container">
+            <h1>Nobel Prize Fields</h1>
+            <nav class="breadcrumb-nav">
+                <a href="rtxnbl.html">Home</a> / <span>Fields</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Fields Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <span class="badge bg-navy text-gold mb-3 px-3 py-2"><i class="fas fa-award me-1"></i> Categories</span>
+                <h2 class="section-title">Six Prestigious Fields</h2>
+                <p class="section-subtitle">The Nobel Prize is awarded in six categories, each recognizing exceptional
+                    contributions to humanity</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 animate-on-scroll">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-primary bg-opacity-10 text-primary">
+                            <i class="fas fa-atom"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Physics</h3>
+                        <p class="text-muted">Awarded by the Royal Swedish Academy of Sciences for outstanding
+                            contributions in the field of physics.</p>
+                        <a href="#physics" class="btn btn-outline-primary rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-on-scroll delay-1">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-success bg-opacity-10 text-success">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Chemistry</h3>
+                        <p class="text-muted">Awarded by the Royal Swedish Academy of Sciences for outstanding
+                            contributions in chemistry.</p>
+                        <a href="#chemistry" class="btn btn-outline-success rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-on-scroll delay-2">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-danger bg-opacity-10 text-danger">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Medicine</h3>
+                        <p class="text-muted">Awarded by the Nobel Assembly at Karolinska Institutet for discoveries in
+                            physiology or medicine.</p>
+                        <a href="#medicine" class="btn btn-outline-danger rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-on-scroll">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-warning bg-opacity-10 text-warning">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Literature</h3>
+                        <p class="text-muted">Awarded by the Swedish Academy for outstanding literary work in an ideal
+                            direction.</p>
+                        <a href="#literature" class="btn btn-outline-warning rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-on-scroll delay-1">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-info bg-opacity-10 text-info">
+                            <i class="fas fa-dove"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Peace</h3>
+                        <p class="text-muted">Awarded by the Norwegian Nobel Committee for promoting fraternity between
+                            nations and peace.</p>
+                        <a href="#peace" class="btn btn-outline-info rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-on-scroll delay-2">
+                    <div class="card field-card h-100 text-center p-4">
+                        <div class="field-icon bg-secondary bg-opacity-10 text-secondary">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="h4 mb-3">Economic Sciences</h3>
+                        <p class="text-muted">Awarded by the Royal Swedish Academy of Sciences for outstanding
+                            contributions in economic sciences.</p>
+                        <a href="#economics" class="btn btn-outline-secondary rounded-pill mt-3">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Fields -->
+    <section class="section bg-light" id="physics">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-primary mb-3 px-3 py-2"><i class="fas fa-atom me-1"></i> Physics</span>
+                    <h2 class="section-title text-start">Physics Nobel Prize</h2>
+                    <p class="lead text-muted">The Nobel Prize in Physics is awarded annually by the Royal Swedish
+                        Academy of Sciences to scientists in the various fields of physics.</p>
+                    <p class="text-muted">It is one of the five Nobel Prizes established by the will of Alfred Nobel in
+                        1895 and awarded since 1901. The first Nobel Prize in Physics was awarded to Wilhelm Conrad
+                        Röntgen for his discovery of X-rays.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Awarded since 1901</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> 219 laureates (as of
+                            2024)</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> 4 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-primary me-2"></i> Awarded by Royal Swedish
+                            Academy</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-primary rounded-pill mt-3">View Physics Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="download (1).webp"
+                        alt="Physics Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="chemistry">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-success mb-3 px-3 py-2"><i class="fas fa-flask me-1"></i> Chemistry</span>
+                    <h2 class="section-title text-start">Chemistry Nobel Prize</h2>
+                    <p class="lead text-muted">The Nobel Prize in Chemistry is awarded annually by the Royal Swedish
+                        Academy of Sciences to scientists in the various fields of chemistry.</p>
+                    <p class="text-muted">The prize recognizes outstanding contributions in chemical science. It was
+                        first awarded in 1901 to Jacobus Henricus van 't Hoff for his discovery of the laws of chemical
+                        dynamics and osmotic pressure.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Awarded since 1901</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> 194 laureates (as of
+                            2024)</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> 8 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Awarded by Royal Swedish
+                            Academy</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-success rounded-pill mt-3">View Chemistry Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=600&h=400&fit=crop"
+                        alt="Chemistry Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="medicine">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-danger mb-3 px-3 py-2"><i class="fas fa-heartbeat me-1"></i> Medicine</span>
+                    <h2 class="section-title text-start">Physiology or Medicine Nobel Prize</h2>
+                    <p class="lead text-muted">The Nobel Prize in Physiology or Medicine is awarded by the Nobel
+                        Assembly at Karolinska Institutet for discoveries in the life sciences.</p>
+                    <p class="text-muted">The prize recognizes outstanding discoveries concerning the physiology or
+                        medicine of humankind. It was first awarded in 1901 to Emil Adolf von Behring for his work on
+                        serum therapy.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-danger me-2"></i> Awarded since 1901</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-danger me-2"></i> 227 laureates (as of 2024)
+                        </li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-danger me-2"></i> 13 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-danger me-2"></i> Awarded by Karolinska
+                            Institutet</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-danger rounded-pill mt-3">View Medicine Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=600&h=400&fit=crop"
+                        alt="Medicine Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="literature">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-warning text-dark mb-3 px-3 py-2"><i class="fas fa-book me-1"></i>
+                        Literature</span>
+                    <h2 class="section-title text-start">Literature Nobel Prize</h2>
+                    <p class="lead text-muted">The Nobel Prize in Literature is awarded annually by the Swedish Academy
+                        to authors for outstanding contributions in the field of literature.</p>
+                    <p class="text-muted">The prize recognizes outstanding literary work in an ideal direction. It was
+                        first awarded in 1901 to Sully Prudhomme for his poetic composition.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-warning me-2"></i> Awarded since 1901</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-warning me-2"></i> 120 laureates (as of
+                            2024)</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-warning me-2"></i> 17 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-warning me-2"></i> Awarded by Swedish
+                            Academy</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-warning rounded-pill mt-3">View Literature Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=600&h=400&fit=crop"
+                        alt="Literature Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="peace">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-info text-white mb-3 px-3 py-2"><i class="fas fa-dove me-1"></i> Peace</span>
+                    <h2 class="section-title text-start">Peace Nobel Prize</h2>
+                    <p class="lead text-muted">The Nobel Peace Prize is awarded annually by the Norwegian Nobel
+                        Committee to those who have done the most or best work for fraternity between nations.</p>
+                    <p class="text-muted">The prize recognizes efforts to promote peace, reduce standing armies, and
+                        establish peace congresses. It was first awarded in 1901 to Henry Dunant and Frédéric Passy.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> Awarded since 1901</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> 111 laureates (as of 2024)
+                        </li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> 19 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-info me-2"></i> Awarded by Norwegian Nobel
+                            Committee</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-info rounded-pill mt-3">View Peace Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="OIP (3).webp"
+                        alt="Peace Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="economics">
+        <div class="container">
+            <div class="row align-items-center flex-row-reverse">
+                <div class="col-lg-6 animate-on-scroll">
+                    <span class="badge bg-secondary mb-3 px-3 py-2"><i class="fas fa-chart-line me-1"></i> Economic
+                        Sciences</span>
+                    <h2 class="section-title text-start">Economic Sciences Nobel Prize</h2>
+                    <p class="lead text-muted">The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred
+                        Nobel is awarded by the Royal Swedish Academy of Sciences.</p>
+                    <p class="text-muted">Established in 1968 by Sveriges Riksbank, this prize recognizes outstanding
+                        contributions in the field of economic sciences. It was first awarded in 1969 to Ragnar Frisch
+                        and Jan Tinbergen.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-check-circle text-secondary me-2"></i> Awarded since 1969</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-secondary me-2"></i> 92 laureates (as of
+                            2024)</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-secondary me-2"></i> 3 women laureates</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-secondary me-2"></i> Awarded by Royal
+                            Swedish Academy</li>
+                    </ul>
+                    <a href="winners.html" class="btn btn-secondary rounded-pill mt-3">View Economics Laureates</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 animate-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop"
+                        alt="Economic Sciences Nobel Prize" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row footer-grid">
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <div class="logo mb-4">
+                        <div class="logo-icon">N</div>
+                        <span class="logo-text">Nobel<span>Prize</span></span>
+                    </div>
+                    <p>The Nobel Prize recognizes outstanding contributions to humanity in physics, chemistry, medicine,
+                        literature, peace, and economic sciences.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="rtxnbl.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="fields.html">Fields</a></li>
+                        <li><a href="winners.html">Winners</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-2 footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="videos.html">Videos</a></li>
+                        <li><a href="nominations.html">Nominations</a></li>
+                        <li><a href="news-events.html">News & Events</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-4 footer-col">
+                    <h3>Contact</h3>
+                    <p>MUHAMMAD  HUZAIFA, HAFIZ  M RUHAIM, AYAAN  ALI KHOWAJA, MUHAMMAD  UMAR</p>
+                    <p><i class="fas fa-envelope me-2 text-gold"></i> huzaifa2510d@aptechgdn.net, ruhaim2510d@aptechgdn.net, ayaan2510d@aptechgdn.net, umar2510d@aptechgdn.net</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> 2024 Nobel Prize Website. All rights reserved. | Designed with <i
+                        class="fas fa-heart text-danger"></i> for educational purposes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
