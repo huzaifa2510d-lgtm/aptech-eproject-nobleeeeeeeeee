@@ -25,7 +25,7 @@ html_content = '''<!DOCTYPE html>
 <!-- Navigation -->
 <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
 <div class="container nav-container">
-<a class="logo navbar-brand" href="rtxnbl.html">
+<a class="logo navbar-brand" href="index.html">
 <div class="logo-icon">N</div>
 <span class="logo-text">Nobel<span>Prize</span>
 </a>
@@ -34,7 +34,7 @@ html_content = '''<!DOCTYPE html>
 </button>
 <div class="collapse navbar-collapse nav-links" id="navbarNav">
 <ul class="navbar-nav ms-auto align-items-center">
-<li class="nav-item"><a class="nav-link active" href="rtxnbl.html"><i class="fas fa-home me-1"></i> Home</a></li>
+<li class="nav-item"><a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i> Home</a></li>
 <li class="nav-item"><a class="nav-link" href="about.html"><i class="fas fa-info-circle me-1"></i> About</a></li>
 <li class="nav-item"><a class="nav-link" href="fields.html"><i class="fas fa-award me-1"></i> Fields</a></li>
 <li class="nav-item"><a class="nav-link" href="winners.html"><i class="fas fa-users me-1"></i> Winners</a></li>
@@ -359,7 +359,7 @@ html_content = '''<!DOCTYPE html>
 <div class="col-md-6 col-lg-2 footer-col">
 <h3>Quick Links</h3>
 <ul>
-<li><a href="rtxnbl.html">Home</a></li>
+<li><a href="index.html">Home</a></li>
 <li><a href="about.html">About</a></li>
 <li><a href="fields.html">Fields</a></li>
 <li><a href="winners.html">Winners</a></li>
@@ -468,6 +468,6 @@ item.querySelector('.faq-body-advanced').style.maxHeight=item.querySelector('.fa
 </body>
 </html>'''
 
-with open('rtxnbl.html', 'w', encoding='utf-8') as f:
+with open('index.html', 'w', encoding='utf-8') as f:
     f.write(html_content)
-print('rtxnbl.html written successfully!')
+print('index.html written successfully!')
